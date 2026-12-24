@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 24 Dec 2026 13:05:56 +0000
+Description: Official APT repository for Itergen Systems packages
+Label: Itergen Systems APT Repository
+Origin: Itergen Systems
+Suite: stable
+MD5Sum:
+ c208a5a92b4a770675b78ea02517fc7b              691 main/binary-amd64/Packages
+ 2c49cd82503301b8cd38191cef94fc88              500 main/binary-amd64/Packages.gz
+ 2e1b02d59f24b7051bddb52954561a24              691 main/binary-arm64/Packages
+ 1109641ec294873bd5244b9a69ee972d              498 main/binary-arm64/Packages.gz
+SHA1:
+ cb3b278c3c0e22ae44429f360b3e6d3e7543b434              691 main/binary-amd64/Packages
+ e0d8969a6892a46e2538a496a78e3d16d35fb6fa              500 main/binary-amd64/Packages.gz
+ e4a38cbf96d3be33eb44f5db722725f4c2981eda              691 main/binary-arm64/Packages
+ cd499090096a2cb62663944fe1ba78d1c1d214b4              498 main/binary-arm64/Packages.gz
+SHA256:
+ af4f3496caa457c4db2464ceeb0bce005554b774b748292171ab60357649f2b5              691 main/binary-amd64/Packages
+ 25e4d38e491274f08b545ddf9e7f605a9a47918b1ec5cb2f67c39f68aba23b80              500 main/binary-amd64/Packages.gz
+ 5d3e20921bfe84d0ef8096e138b0c02882c5bafb42de07177f7f72ea63c5581d              691 main/binary-arm64/Packages
+ a29e29fcf1c4e78ebede0378414e6491532e689f3a194b108e5b5df44650cb63              498 main/binary-arm64/Packages.gz
+SHA512:
+ 10c733f6a8c872037c4fb1611ec5f90dbc6dd4dc74920341e2464480a1b8a39e9ebecd3154eb834458bf7c6d98d818511493f09a97cc0ae8cad8ab6287aad5fb              691 main/binary-amd64/Packages
+ 12f872dca3d804867dab43a2ebcfab9e83d0f6bad4460d76a556b7379914ca1ada462e6d3449c9f695e02e2034e8d4790ad746b18520a3c74b0971c876c7b10c              500 main/binary-amd64/Packages.gz
+ 4360153a1bc102d3aeaae58ac06e3448f5d03e7dbf2b4e64fb00a2c492f92ccac74f192529cbdf9f2ee930756e36b498fc1da9cf9d41d918a4576f2023042584              691 main/binary-arm64/Packages
+ 3d00eec48760155a7a945096eb87f3489f41f2cf06b54e4abd0dcffd5aa425e02489f5b89f3f63e4eefc1c9a480789e720091ecb9a4d2112879ff93303932eea              498 main/binary-arm64/Packages.gz
