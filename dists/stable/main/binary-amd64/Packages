@@ -88,3 +88,21 @@ Description: IDE-agnostic CLI tool for managing git-backed copyright headers.
  Replaces editor-specific copyright plugins with a single repository-level
  setup that works consistently across any editor, language, and OS.
 
+Package: rightstamp
+Version: 0.2.1-1
+Architecture: amd64
+Maintainer: Itergen Systems Ltd. <admin@itergen.net>
+Installed-Size: 4111
+Depends: git
+Filename: pool/main/r/rightstamp/rightstamp_0.2.1_amd64.deb
+Size: 1648832
+MD5sum: 702a618f87e65a935fc85ca7fc48b85f
+SHA1: 8276c85a83206400d7c0c2fef5f5d737fc88b2a5
+SHA256: 3a3647f7964b64ac7f32120a210ed2b9d22118513513d3cf74994cf14752650b
+Section: devel
+Priority: optional
+Homepage: https://github.com/itergen-systems/Rightstamp
+Description: IDE-agnostic CLI tool for managing git-backed copyright headers.
+ Replaces editor-specific copyright plugins with a single repository-level
+ setup that works consistently across any editor, language, and OS.
+
