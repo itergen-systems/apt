@@ -1,28 +1,28 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Mon, 28 Dec 2026 16:27:42 +0000
+Date: Mon, 28 Dec 2026 16:37:22 +0000
 Description: Official APT repository for Itergen Systems packages
 Label: Itergen Systems APT Repository
 Origin: Itergen Systems
 Suite: stable
 MD5Sum:
- d3fa06b4602531f8678218e14652b2f2             1382 main/binary-amd64/Packages
- a9b1f6e0e9a598774aae2fb24cbeb81b              626 main/binary-amd64/Packages.gz
- 4e69fec4301e8e619df65bff4b5a01d9             1382 main/binary-arm64/Packages
- 3f23f3d4dfea49dbc1508c2d5c8957ec              622 main/binary-arm64/Packages.gz
+ 97d554729c44b89b0d5e0df83b5c666e             2073 main/binary-amd64/Packages
+ 0e9335a3fa3534f4809ab4eba95226c8              737 main/binary-amd64/Packages.gz
+ 241a6095cdc7ecbb3733a42466590549             2073 main/binary-arm64/Packages
+ cd0a880e1da534a53c83dd5f1ab1d51a              732 main/binary-arm64/Packages.gz
 SHA1:
- 370a2b56cd1809c7f5eed5a1b35e319e43714052             1382 main/binary-amd64/Packages
- bc7e901b158b2c418bc7dee2dc50b5db68d8d9d3              626 main/binary-amd64/Packages.gz
- 9e048fcc5ee14fca679b2037ae4b1556cee65c10             1382 main/binary-arm64/Packages
- 261b9eb8777b1deec5163bb4ad5eab52f00cf579              622 main/binary-arm64/Packages.gz
+ dc17fff7022e6c89ec639b85fe8f4f600fb09053             2073 main/binary-amd64/Packages
+ bffe6fbd312e184d0148bdacac251dbf31b42811              737 main/binary-amd64/Packages.gz
+ 3479f8555201bc078251d996df27ab3c44a4775c             2073 main/binary-arm64/Packages
+ 6fe7e5b3c2e05329f70ca22e7a1c40700c398fc3              732 main/binary-arm64/Packages.gz
 SHA256:
- e35f062c2d184bbe58cc21ac1924c827efa097f0bbb746d63ff67ddbcecc51ac             1382 main/binary-amd64/Packages
- 550e0541fe41309749faa3cb65310d7ab1f93a1b7b451ac03d34d6d8b9b55970              626 main/binary-amd64/Packages.gz
- 600713d8bbcd9f698b144a16975eb2c8a24623e7efe85fce175e5b96bbd31988             1382 main/binary-arm64/Packages
- e5b9ec853bd92415f58f6cf5e21300b3dfaff067f728b963203c969802e93fc8              622 main/binary-arm64/Packages.gz
+ 060e5bda1119ca0442c4aeb4aa065a1b60e4d8b76351a9d7fca95b2f8dca8c17             2073 main/binary-amd64/Packages
+ a3553cbf7067676d4d01e138213b9ed6f2f53dd9eafb0799f08621c6845324a4              737 main/binary-amd64/Packages.gz
+ 2da08db834720dd1990d3c752d130128ae154a7ab354afb8bc4edebf32a2703b             2073 main/binary-arm64/Packages
+ 3f526bd73e7d000df98835b63b465991afb8ecb12c43f2b6a4ae13cc4baefe06              732 main/binary-arm64/Packages.gz
 SHA512:
- 5993b3493de0a8af1f81787e5f076849f7c28c804109d9cc1675f703858e9bf079d7fdd68d6a4e57da92c0437cae74a77a3832a0076afe74e2aa4207cc495ee7             1382 main/binary-amd64/Packages
- 66eb08f36c06d79300c3b06d4566716908ce22775a09d8b2d18a90effb61a13bfefb630488eaedace04f02952b720af628a4b861706fcd8cd62fcd3fd1c55af0              626 main/binary-amd64/Packages.gz
- 6ee17d597cf3d657edd01957fa6f0dd6bfe66b589fb49d6cd6217196c4c61800bf409d772a2d3fb115e2a52d68cf1bc6cb46c30821cb4d7ebb022033ec9f701b             1382 main/binary-arm64/Packages
- 5e964e2a7c5bb8fdc7c1b51316686840d678777f0d44c3d265a342f88ba36d9aca4a2bb2397a2df0188ca330eb33d9268921c9e6001b04bae39b0e72d6a7a288              622 main/binary-arm64/Packages.gz
+ e34abe35a13fcfbc8b0b76eab8e8fd1ee687693ab70c1491721c499cf95ab42cac5490f3c1b90926ecb9769f655de3162e0bf034e481f82c34ed28c7dc707c4b             2073 main/binary-amd64/Packages
+ 30026901abf34ba63bd7079054deffe40f871235757e3fbe734d556961c021f491ff646d49ad8f92fa9851361836f532fdfcecdf795b7e1c1abcb5f7b7707103              737 main/binary-amd64/Packages.gz
+ d4d242b1f60f328eef9d367e46c185af90c19c369024c1a3a150deca43f74f792088d487288137ece7ff93f2f65815a1fa2d854dc257f7309a5242b0fc862eb8             2073 main/binary-arm64/Packages
+ 501dd4ca009f30d140bfa7ae2e9d75bc8bd4574fee6897e055490dca1c49a442d17488c85752d596b150986578aff8fe49e980781bfee546897daee59abbab64              732 main/binary-arm64/Packages.gz
